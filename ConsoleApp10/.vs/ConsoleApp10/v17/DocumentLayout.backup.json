@@ -1,0 +1,158 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\udayabhaskar.kommine\\Desktop\\Training\\interview\\ConsoleApp10\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8382C8E9-858E-4060-ACF6-0C5A86D2223B}|ConsoleApp10\\ConsoleApp10.csproj|c:\\users\\udayabhaskar.kommine\\desktop\\training\\interview\\consoleapp10\\consoleapp10\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8382C8E9-858E-4060-ACF6-0C5A86D2223B}|ConsoleApp10\\ConsoleApp10.csproj|solutionrelative:consoleapp10\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8382C8E9-858E-4060-ACF6-0C5A86D2223B}|ConsoleApp10\\ConsoleApp10.csproj|c:\\users\\udayabhaskar.kommine\\desktop\\training\\interview\\consoleapp10\\consoleapp10\\adapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8382C8E9-858E-4060-ACF6-0C5A86D2223B}|ConsoleApp10\\ConsoleApp10.csproj|solutionrelative:consoleapp10\\adapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8382C8E9-858E-4060-ACF6-0C5A86D2223B}|ConsoleApp10\\ConsoleApp10.csproj|c:\\users\\udayabhaskar.kommine\\desktop\\training\\interview\\consoleapp10\\consoleapp10\\porxy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8382C8E9-858E-4060-ACF6-0C5A86D2223B}|ConsoleApp10\\ConsoleApp10.csproj|solutionrelative:consoleapp10\\porxy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8382C8E9-858E-4060-ACF6-0C5A86D2223B}|ConsoleApp10\\ConsoleApp10.csproj|c:\\users\\udayabhaskar.kommine\\desktop\\training\\interview\\consoleapp10\\consoleapp10\\singleton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8382C8E9-858E-4060-ACF6-0C5A86D2223B}|ConsoleApp10\\ConsoleApp10.csproj|solutionrelative:consoleapp10\\singleton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 18,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a975660a-81e4-4830-aa25-1b824c3bf732}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{4d6d6ebe-7ba3-4ad2-94e2-5747f962b50b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Adapter.cs",
+              "DocumentMoniker": "C:\\Users\\udayabhaskar.kommine\\Desktop\\Training\\interview\\ConsoleApp10\\ConsoleApp10\\Adapter.cs",
+              "RelativeDocumentMoniker": "ConsoleApp10\\Adapter.cs",
+              "ToolTip": "C:\\Users\\udayabhaskar.kommine\\Desktop\\Training\\interview\\ConsoleApp10\\ConsoleApp10\\Adapter.cs",
+              "RelativeToolTip": "ConsoleApp10\\Adapter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T07:20:57.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Porxy.cs",
+              "DocumentMoniker": "C:\\Users\\udayabhaskar.kommine\\Desktop\\Training\\interview\\ConsoleApp10\\ConsoleApp10\\Porxy.cs",
+              "RelativeDocumentMoniker": "ConsoleApp10\\Porxy.cs",
+              "ToolTip": "C:\\Users\\udayabhaskar.kommine\\Desktop\\Training\\interview\\ConsoleApp10\\ConsoleApp10\\Porxy.cs",
+              "RelativeToolTip": "ConsoleApp10\\Porxy.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T07:19:32.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "singleton.cs",
+              "DocumentMoniker": "C:\\Users\\udayabhaskar.kommine\\Desktop\\Training\\interview\\ConsoleApp10\\ConsoleApp10\\singleton.cs",
+              "RelativeDocumentMoniker": "ConsoleApp10\\singleton.cs",
+              "ToolTip": "C:\\Users\\udayabhaskar.kommine\\Desktop\\Training\\interview\\ConsoleApp10\\ConsoleApp10\\singleton.cs",
+              "RelativeToolTip": "ConsoleApp10\\singleton.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T07:11:42.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\udayabhaskar.kommine\\Desktop\\Training\\interview\\ConsoleApp10\\ConsoleApp10\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp10\\Program.cs",
+              "ToolTip": "C:\\Users\\udayabhaskar.kommine\\Desktop\\Training\\interview\\ConsoleApp10\\ConsoleApp10\\Program.cs*",
+              "RelativeToolTip": "ConsoleApp10\\Program.cs*",
+              "ViewState": "AgIAABMAAAAAAAAAAAAwwCUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T06:34:27.35Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{007a3a6b-b5b2-454d-a2bd-cf929f989be2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
